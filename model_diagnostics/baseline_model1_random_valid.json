@@ -1,0 +1,20 @@
+{
+  "model": "baseline_model1.keras",
+  "split": "random",
+  "subset": "valid",
+  "threshold": 0.5,
+  "precision": 0.8455882352941176,
+  "recall": 0.8646616541353384,
+  "f1": 0.8550185873605948,
+  "average_precision": 0.9364284704184674,
+  "confusion_matrix": [
+    [
+      1016,
+      21
+    ],
+    [
+      18,
+      115
+    ]
+  ]
+}

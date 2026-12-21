@@ -1,0 +1,20 @@
+{
+  "model": "improved_model1.keras",
+  "split": "grouped",
+  "subset": "test",
+  "threshold": 0.4459698498249054,
+  "precision": 0.923469387755102,
+  "recall": 0.9783783783783784,
+  "f1": 0.9501312335958005,
+  "average_precision": 0.993960444925367,
+  "confusion_matrix": [
+    [
+      1378,
+      15
+    ],
+    [
+      4,
+      181
+    ]
+  ]
+}

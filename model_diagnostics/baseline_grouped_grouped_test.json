@@ -1,0 +1,20 @@
+{
+  "model": "baseline_grouped.keras",
+  "split": "grouped",
+  "subset": "test",
+  "threshold": 0.31758275628089905,
+  "precision": 0.785,
+  "recall": 0.8486486486486486,
+  "f1": 0.8155844155844156,
+  "average_precision": 0.875098669357407,
+  "confusion_matrix": [
+    [
+      1350,
+      43
+    ],
+    [
+      28,
+      157
+    ]
+  ]
+}

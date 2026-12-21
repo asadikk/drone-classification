@@ -1,0 +1,20 @@
+{
+  "model": "improved_random.keras",
+  "split": "random",
+  "subset": "test",
+  "threshold": 0.4553881287574768,
+  "precision": 0.9689922480620154,
+  "recall": 0.9328358208955224,
+  "f1": 0.9505703422053232,
+  "average_precision": 0.9847701175702486,
+  "confusion_matrix": [
+    [
+      1033,
+      4
+    ],
+    [
+      9,
+      125
+    ]
+  ]
+}

@@ -1,0 +1,8 @@
+# The dataset licence does not allow redistribution
+Binary_Drone_Audio/
+Datasets/
+
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
