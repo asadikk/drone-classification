@@ -1,6 +1,6 @@
 # Drone Audio Classification
 
-> **A personal learning project.** I built this to practise audio classification with deep learning: turning sound into spectrograms, training a CNN, and evaluating it honestly. It is not a product or a detection system, and it is not meant for real-world use.
+> **A personal learning project.** I built this to practice audio classification with deep learning: turning sound into spectrograms, training a CNN, and evaluating it. It is not a product or a detection system, and it is not meant for real-world use.
 
 A small convolutional neural network that listens to one second of audio and decides whether it contains a **drone** or something else (**unknown**). It is built with TensorFlow/Keras and works on log-mel spectrograms.
 
